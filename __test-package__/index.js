@@ -128,10 +128,10 @@ function extractTarPackage () {
   fs.mkdirSync(localNodeModulesPath, { recursive: true });
   
   // unpack it to local `node_modules`
-  tar.x({
+  // tar v8 removed the `sync` option; use extractSync instead of x({sync: true})
+  tar.extractSync({
     C: localNodeModulesPath,
-    file: tarFileName,
-    sync: true
+    file: tarFileName
   });
 
   // remove old tar file
