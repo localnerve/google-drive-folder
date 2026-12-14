@@ -1,6 +1,6 @@
 {
   "name": "@localnerve/google-drive-folder",
-  "version": "21.1.2",
+  "version": "22.0.0",
   "description": "Stream files from a Google Drive folder",
   "type": "module",
   "main": "./cjs/index.cjs",
@@ -40,22 +40,22 @@
   },
   "homepage": "https://github.com/localnerve/google-drive-folder#readme",
   "devDependencies": {
-    "@babel/cli": "^8.1.5",
+    "@babel/cli": "^8.1.7",
     "@babel/preset-env": "^8.1.5",
     "@eslint/js": "^10.0.1",
     "c8": "^12.0.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "globals": "^17.15.0",
     "micromark": "^4.0.3",
     "micromark-extension-directive": "^4.0.0",
-    "tar": "^8.1.5"
+    "tar": "^8.1.8"
   },
   "dependencies": {
     "@googleapis/drive": "^28.0.0"
   },
   "overrides": {
-    "minimatch": "^11.0.11",
-    "glob": "^15.0.2"
+    "minimatch": "^11.0.13",
+    "glob": "^15.0.3"
   },
   "funding": [
     {
